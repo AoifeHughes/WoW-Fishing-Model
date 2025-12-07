@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wow-fishing-model"
+version = "1.1.0"
+description = "A fishing bot for World of Warcraft Classic using image recognition"
+readme = "README.md"
+authors = [
+    {name = "Aoife Hughes", email = "aoife1hughes@gmail.com"}
+]
+license = {text = "GPL-3.0-or-later"}
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+keywords = ["wow", "world-of-warcraft", "fishing", "bot", "automation"]
+requires-python = ">=3.8"
+dependencies = [
+    "pyautogui>=0.9.50",
+    "opencv-python>=4.5.0",
+    "pynput>=1.7.0",
+    "soundcard>=0.4.2",
+    "numpy>=1.20.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/AoifeHughes/WoW-Fishing-Model"
+Repository = "https://github.com/AoifeHughes/WoW-Fishing-Model"
+Issues = "https://github.com/AoifeHughes/WoW-Fishing-Model/issues"
+
+[project.scripts]
+wow-fishing-bot = "wow_fishing_model:main"
+
+[tool.setuptools]
+packages = ["wow_fishing_model"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+"*" = ["*.jpg", "*.png"]
